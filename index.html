@@ -479,117 +479,456 @@
         <!-- =====================================================================
              5. قسم إرشادات التثبيت وتخطي رسالة أندرويد (Install Guide)
         ====================================================================== -->
-        <section id="install-guide" class="py-12 px-4 bg-slate-900/90 border-y border-slate-800">
+        <!-- =====================================================================
+             5. قسم إرشادات التثبيت التفاعلي بالصور (تخطي Play للحماية - 7 خطوات)
+        ====================================================================== -->
+        <section id="install-guide" class="py-14 px-4 bg-slate-950/90 border-y border-slate-800">
             <div class="max-w-5xl mx-auto">
-                <div class="text-center max-w-2xl mx-auto mb-8">
-                    <span class="bg-amber-500/15 text-amber-400 border border-amber-500/30 text-xs font-extrabold px-3 py-1 rounded-full">
-                        خطوات التثبيت في 30 ثانية
+                <!-- العنوان الرئيسي -->
+                <div class="text-center max-w-2xl mx-auto mb-7">
+                    <span class="text-xs font-extrabold text-brand-orangeLight tracking-wide">
+                        دليل مصوّر خطوة بخطوة
                     </span>
-                    <h3 class="text-2xl sm:text-3xl font-black text-white mt-3">
-                        إزاي تثبت التطبيق على تليفونك الأندرويد؟
+                    <h3 class="text-2xl sm:text-4xl font-black text-white mt-2 leading-snug">
+                        طريقة التثبيت بالصور (تخطي رسالة حماية Play في 30 ثانية)
                     </h3>
-                    <p class="text-slate-400 text-sm mt-2">
-                        بما إنك بتحمل التطبيق برابط مباشر من الموقع الرسمي (مش من المتجر)، الموبايل ممكن يطلعلك تنبيه روتيني عادي جداً.. دي خطوات التثبيت بالتفصيل:
-                    </p>
                 </div>
 
-                <!-- الـ 3 خطوات -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    
-                    <!-- الخطوة 1 -->
-                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-5 relative overflow-hidden">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="w-10 h-10 rounded-xl bg-brand-orange text-white font-black text-lg flex items-center justify-center shadow-md">1</span>
-                            <i class="fa-solid fa-file-arrow-down text-3xl text-slate-600"></i>
-                        </div>
-                        <h4 class="text-lg font-extrabold text-white mb-2">حمل وافتح ملف الـ APK</h4>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            اضغط على زرار <strong class="text-amber-400">"تحميل التطبيق مجاناً"</strong> فوق. لو المتصفح طلعلك رسالة (قد يكون الملف ضاراً) دوس على <strong class="text-white">"تنزيل على أي حال" (Download anyway)</strong> وافتح الملف.
+                <!-- مربع الأمان الأخضر -->
+                <div class="max-w-3xl mx-auto mb-10 bg-emerald-950/35 border border-emerald-500/35 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 text-right shadow-lg">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5 text-lg">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-sm sm:text-base font-extrabold text-emerald-400">
+                            ليه Google Play للحماية بيوقف التثبيت مؤقتاً؟ وهل التطبيق آمن؟
+                        </h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            جوجل بيوقف تلقائياً أي تطبيق بينزل من بره متجر Play كإجراء روتيني. اطمّن تماماً: <strong class="text-white">تطبيق خدها زق مجاني وآمن 100%</strong>، مفيش فيه تسجيل حساب ولا بيطلب أي بيانات شخصية، وبيستخدم الـ GPS بس لما تطلب منه يحسبلك أقرب ورشة. وكمان <strong class="text-emerald-400">جوجل بترجّع تفعل الحماية تلقائياً تاني يوم</strong> (أو تقدر ترجّعها بنفسك فور التثبيت).
                         </p>
                     </div>
-
-                    <!-- الخطوة 2 -->
-                    <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-5 relative overflow-hidden">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="w-10 h-10 rounded-xl bg-brand-orange text-white font-black text-lg flex items-center justify-center shadow-md">2</span>
-                            <i class="fa-solid fa-toggle-on text-3xl text-emerald-400"></i>
-                        </div>
-                        <h4 class="text-lg font-extrabold text-white mb-2">السماح بالتثبيت من المتصفح</h4>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            لو دي أول مرة تثبت تطبيق من المتصفح، تليفونك هيطلب تفعيل خيار <strong class="text-emerald-400">"السماح من هذا المصدر" (Allow from this source)</strong>. فعل الزرار ودوس <strong class="text-white">تثبيت (Install)</strong>.
-                        </p>
-                    </div>
-
-                    <!-- الخطوة 3 -->
-                    <div class="bg-slate-800/90 border-2 border-amber-500/50 rounded-2xl p-5 relative overflow-hidden shadow-lg">
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 font-black text-lg flex items-center justify-center shadow-md">3</span>
-                            <i class="fa-solid fa-circle-check text-3xl text-amber-400"></i>
-                        </div>
-                        <h4 class="text-lg font-extrabold text-white mb-2">تخطي رسالة Play Protect</h4>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            لو ظهرتلك شاشة فحص الحماية، اضغط على كلمة <strong class="text-amber-300 underline">"مزيد من التفاصيل" (More details)</strong> الصغيرة، وبعدها اضغط على <strong class="text-emerald-400">"التثبيت على أي حال" (Install anyway)</strong>.
-                        </p>
-                    </div>
-
                 </div>
 
-                <!-- صورة توضيحية ثابتة لشكل رسالة التثبيت (Static Non-Interactive Visual Box) -->
-                <div class="mt-8 bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6">
-                    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-                        <div class="space-y-2 text-right md:max-w-lg">
-                            <div class="inline-flex items-center gap-2 text-amber-400 font-bold text-xs">
-                                <i class="fa-solid fa-image"></i>
-                                <span>صورة توضيحية لرسالة التثبيت</span>
-                            </div>
-                            <h4 class="text-lg sm:text-xl font-black text-white">
-                                شكل الرسالة اللي ممكن تظهرلك على الموبايل:
-                            </h4>
-                            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                                جوجل بيطلع الرسالة دي لأي تطبيق بيتم تحميله من خارج المتجر. كل اللي عليك تدوس على <strong class="text-white">"مزيد من التفاصيل"</strong> وبعدها تدوس <strong class="text-emerald-400">"التثبيت على أي حال"</strong> زي ما متعلم في المعاينة التوضيحية جمبك.
-                            </p>
+                <!-- الشبكة التفاعلية: الخطوات يمين + شاشة الموبايل شمال -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- العمود الأيمن: قائمة الـ 7 خطوات -->
+                    <div class="lg:col-span-7 order-2 lg:order-1">
+                        <div class="flex items-center justify-between mb-4 px-1">
+                            <span class="text-xs sm:text-sm font-extrabold text-slate-200">
+                                اضغط على أي خطوة لمشاهدة شاشتها:
+                            </span>
+                            <span id="guide-step-counter" class="bg-brand-orange/15 border border-brand-orange/40 text-brand-orangeLight text-xs font-extrabold px-3 py-1 rounded-full">
+                                الخطوة 1 من 7
+                            </span>
                         </div>
 
-                        <!-- صندوق ثابت تماماً كأنه صورة لنافذة أندرويد -->
-                        <div class="static-preview w-full max-w-sm bg-slate-800 border border-slate-600 rounded-2xl p-4 shadow-xl text-right">
-                            <div class="flex items-center justify-between border-b border-slate-700 pb-3 mb-3">
-                                <div class="flex items-center gap-2.5">
-                                    <img alt="أيقونة التطبيق" class="app-logo-img w-10 h-10 rounded-xl object-cover border border-amber-500/40 shrink-0 bg-[#A93215]">
-                                    <div>
-                                        <div class="text-xs font-extrabold text-white flex items-center gap-1.5">
-                                            <span>خدها زق</span>
-                                            <span class="text-[10px] text-amber-400 font-normal">(Play Protect)</span>
-                                        </div>
-                                        <div class="text-[11px] text-slate-400">تثبيت مباشر من خارج المتجر</div>
+                        <div id="guide-steps-list" class="space-y-2.5">
+                            <!-- يتم توليد الـ 7 خطوات تلقائياً -->
+                        </div>
+                    </div>
+
+                    <!-- العمود الأيسر: محاكي شاشة الموبايل التفاعلي -->
+                    <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-center lg:sticky lg:top-24">
+                        <div class="w-full max-w-[300px] bg-[#0b0d12] rounded-[2.6rem] p-3 border-[5px] border-slate-800 shadow-2xl relative">
+                            <!-- الشاشة الداخلية -->
+                            <div class="bg-[#12151c] rounded-[2rem] overflow-hidden border border-slate-800/90 flex flex-col min-h-[470px]">
+                                <!-- شريط الحالة العلوي -->
+                                <div class="px-5 pt-2.5 pb-2 flex items-center justify-between text-[10px] font-bold text-slate-300 bg-[#12151c]" dir="ltr">
+                                    <span>5:21</span>
+                                    <div class="w-16 h-4 bg-black rounded-full"></div>
+                                    <div class="flex items-center gap-1.5">
+                                        <span>Wi-Fi</span>
+                                        <span class="bg-slate-700 text-white px-1 rounded text-[9px]">89%</span>
                                     </div>
                                 </div>
-                                <i class="fa-solid fa-shield-halved text-amber-400 text-lg"></i>
-                            </div>
 
-                            <p class="text-xs text-slate-300 leading-relaxed mb-3">
-                                لا يتعرف Play Protect على مطور هذا التطبيق حالياً. التطبيق آمن ويتم تثبيته برابط مباشر.
-                            </p>
-
-                            <div class="flex items-center justify-between pt-1 mb-3">
-                                <span class="text-xs font-extrabold text-amber-400 underline flex items-center gap-1">
-                                    <i class="fa-solid fa-chevron-up text-[10px]"></i>
-                                    <span>1. مزيد من التفاصيل (More details)</span>
-                                </span>
-                                <span class="bg-slate-700 text-slate-400 text-xs font-bold px-4 py-1.5 rounded-lg">
-                                    حسناً (OK)
-                                </span>
-                            </div>
-
-                            <!-- توضيح مكان الزرار بشكل ثابت غير قابل للضغط -->
-                            <div class="bg-emerald-950/60 border border-emerald-500/40 rounded-xl p-2.5">
-                                <div class="w-full bg-emerald-600 text-white font-bold text-xs py-2 px-3 rounded-lg text-center">
-                                    2. التثبيت على أي حال (Install anyway)
+                                <!-- محتوى الشاشة المتغير لكل خطوة -->
+                                <div id="guide-phone-screen" class="flex-1 flex flex-col justify-between relative">
+                                    <!-- يتم تحديثه تلقائياً عند الضغط -->
                                 </div>
                             </div>
                         </div>
+
+                        <!-- أزرار تنقل سريعة تحت الموبايل (مريحة جداً على شاشة التليفون) -->
+                        <div class="flex items-center justify-center gap-2.5 mt-4 w-full max-w-[300px]">
+                            <button type="button" id="guide-prev-btn" onclick="changeGuideStep(-1)"
+                                    class="flex-1 bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-slate-200 font-bold text-xs py-2.5 px-3 rounded-xl border border-slate-700 transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                                <span>السابق</span>
+                            </button>
+                            <button type="button" id="guide-next-btn" onclick="changeGuideStep(1)"
+                                    class="flex-1 bg-brand-orange hover:bg-brand-orangeLight disabled:opacity-40 text-white font-extrabold text-xs py-2.5 px-3 rounded-xl shadow-md transition flex items-center justify-center gap-1.5">
+                                <span>الخطوة التالية</span>
+                                <i class="fa-solid fa-chevron-left text-[10px]"></i>
+                            </button>
+                        </div>
                     </div>
+
                 </div>
             </div>
+
+            <script>
+                (function () {
+                    const GUIDE_STEPS = [
+                        {
+                            num: 1,
+                            title: 'افتح متجر Google Play واضغط على صورة حسابك',
+                            desc: 'أيقونة الحساب موجودة فوق على الشمال في الشاشة الرئيسية لمتجر Play.'
+                        },
+                        {
+                            num: 2,
+                            title: 'اختر «Play للحماية» من القائمة',
+                            desc: 'هتلاقيها بعلامة الدرع تحت «الدفعات والاشتراكات».'
+                        },
+                        {
+                            num: 3,
+                            title: 'اضغط على علامة الترس (الإعدادات) فوق على الشمال',
+                            desc: 'أيقونة الترس ⚙️ الموجودة في الزاوية العلوية اليسرى لصفحة Play للحماية.'
+                        },
+                        {
+                            num: 4,
+                            title: 'اقفل مفتاح «فحص التطبيقات باستخدام Play للحماية»',
+                            desc: 'اضغط على أول مفتاح أزرق عشان توقف الفحص مؤقتاً لحد ما تثبّت التطبيق.'
+                        },
+                        {
+                            num: 5,
+                            title: 'اضغط على «الإيقاف مؤقتاً» في الرسالة',
+                            desc: 'اختر «الإيقاف مؤقتاً» (وسيعاد تفعيل الحماية تلقائياً غداً).'
+                        },
+                        {
+                            num: 6,
+                            title: 'افتح ملف khodhazoq.apk واضغط «تثبيت»',
+                            desc: 'افتح الملف اللي نزلته من المتصفح أو التنزيلات ودوس «تثبيت» وهيكمل فوراً.'
+                        },
+                        {
+                            num: 7,
+                            title: 'افتح «خدها زق» — ومبروك عليك!',
+                            desc: 'التطبيق جاهز يوصلك لأقرب عجلاتي في ثواني (وتقدر ترجع تشغّل الحماية تاني عادي).'
+                        }
+                    ];
+
+                    let currentGuideStep = 1;
+
+                    function getLogoSrc() {
+                        return window.BUILT_IN_LOGO_URI || './favicon.png';
+                    }
+
+                    function renderPhoneScreen(step) {
+                        const logo = getLogoSrc();
+                        const tapBadge = '<span class="inline-block bg-brand-orange text-white text-[9px] font-black px-2 py-0.5 rounded-full shadow-lg animate-bounce whitespace-nowrap">اضغط هنا!</span>';
+
+                        if (step === 1) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col justify-between text-right">
+                                    <div>
+                                        <!-- شريط متجر Play العلوي -->
+                                        <div class="flex items-center justify-between mb-2">
+                                            <div class="flex items-center gap-1.5" dir="ltr">
+                                                <i class="fa-brands fa-google-play text-emerald-400 text-base"></i>
+                                                <span class="text-white font-bold text-xs">Google Play</span>
+                                            </div>
+                                            <div class="flex items-center gap-2">
+                                                <div class="w-7 h-7 rounded-full bg-slate-800/80 flex items-center justify-center text-slate-400 text-xs">
+                                                    <i class="fa-regular fa-bell"></i>
+                                                </div>
+                                                <div class="relative">
+                                                    <div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-brand-orange ring-4 ring-brand-orange/30 flex items-center justify-center text-white text-xs">
+                                                        <i class="fa-regular fa-user"></i>
+                                                    </div>
+                                                    <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 z-20">${tapBadge}</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- التابات -->
+                                        <div class="flex items-center gap-3 text-[10px] text-slate-400 border-b border-slate-800 pb-2 mt-7">
+                                            <span class="text-brand-orangeLight font-bold border-b-2 border-brand-orangeLight pb-1">قائمة الأكثر رواجاً</span>
+                                            <span>التطبيقات المميزة</span>
+                                            <span>لك</span>
+                                        </div>
+
+                                        <!-- كارت وهمي للمتجر -->
+                                        <div class="mt-3 bg-gradient-to-br from-indigo-950/90 to-slate-900 border border-slate-800 rounded-2xl p-3.5 h-32 flex flex-col justify-between">
+                                            <div class="text-center text-[11px] font-bold text-slate-300 mt-4">متجر Google Play</div>
+                                            <div class="flex justify-end">
+                                                <span class="bg-blue-600/40 text-blue-300 text-[9px] font-bold px-3 py-1 rounded-full">تثبيت</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-3 space-y-2.5 opacity-50">
+                                            <div class="flex items-center gap-2.5">
+                                                <div class="w-9 h-9 rounded-xl bg-slate-800"></div>
+                                                <div class="flex-1 space-y-1.5">
+                                                    <div class="h-2 bg-slate-800 rounded w-3/4"></div>
+                                                    <div class="h-2 bg-slate-800 rounded w-1/2"></div>
+                                                </div>
+                                            </div>
+                                            <div class="flex items-center gap-2.5">
+                                                <div class="w-9 h-9 rounded-xl bg-slate-800"></div>
+                                                <div class="flex-1 space-y-1.5">
+                                                    <div class="h-2 bg-slate-800 rounded w-2/3"></div>
+                                                    <div class="h-2 bg-slate-800 rounded w-1/3"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- الشريط السفلي -->
+                                    <div class="border-t border-slate-800 pt-2 flex justify-around text-[9px] text-slate-500 font-bold">
+                                        <span>الألعاب</span>
+                                        <span class="text-slate-300">التطبيقات</span>
+                                        <span>بحث</span>
+                                        <span>الكتب</span>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        if (step === 2) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col justify-center text-right bg-black/40">
+                                    <div class="bg-[#1b1f2a] border border-slate-700/80 rounded-2xl p-3 shadow-xl space-y-2">
+                                        <div class="flex items-center gap-2.5 pb-2.5 border-b border-slate-700/70">
+                                            <div class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-white text-xs">
+                                                <i class="fa-solid fa-user"></i>
+                                            </div>
+                                            <div>
+                                                <div class="text-[11px] font-bold text-white">حساب Google الخاص بك</div>
+                                                <div class="text-[9px] text-slate-400">user@gmail.com</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-center gap-2.5 px-2.5 py-2 text-[11px] text-slate-400">
+                                            <i class="fa-solid fa-layer-group w-4 text-center"></i>
+                                            <span>إدارة التطبيقات والأجهزة</span>
+                                        </div>
+                                        <div class="flex items-center gap-2.5 px-2.5 py-2 text-[11px] text-slate-400">
+                                            <i class="fa-regular fa-credit-card w-4 text-center"></i>
+                                            <span>الدفعات والاشتراكات</span>
+                                        </div>
+
+                                        <!-- العنصر المحدد: Play للحماية -->
+                                        <div class="relative bg-brand-orange/15 border-2 border-brand-orange rounded-xl px-2.5 py-2.5 flex items-center justify-between text-white">
+                                            <div class="flex items-center gap-2.5 text-xs font-extrabold">
+                                                <i class="fa-solid fa-shield-halved text-emerald-400 w-4 text-center"></i>
+                                                <span>Play للحماية</span>
+                                            </div>
+                                            ${tapBadge}
+                                        </div>
+
+                                        <div class="flex items-center gap-2.5 px-2.5 py-2 text-[11px] text-slate-400">
+                                            <i class="fa-solid fa-gear w-4 text-center"></i>
+                                            <span>الإعدادات</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        if (step === 3) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col text-right">
+                                    <!-- هيدر صفحة Play للحماية -->
+                                    <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+                                        <div class="flex items-center gap-2 text-white text-xs font-extrabold">
+                                            <i class="fa-solid fa-arrow-right text-slate-400"></i>
+                                            <span>Play للحماية</span>
+                                        </div>
+                                        <div class="relative">
+                                            <div class="w-8 h-8 rounded-full bg-brand-orange/20 border-2 border-brand-orange ring-4 ring-brand-orange/25 flex items-center justify-center text-white text-sm">
+                                                <i class="fa-solid fa-gear"></i>
+                                            </div>
+                                            <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 z-20">${tapBadge}</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- محتوى الصفحة -->
+                                    <div class="mt-10 text-center space-y-3">
+                                        <div class="w-16 h-16 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-3xl mx-auto">
+                                            <i class="fa-solid fa-shield-halved"></i>
+                                        </div>
+                                        <div class="text-xs font-extrabold text-white">لم يتم العثور على تطبيقات ضارة</div>
+                                        <div class="text-[10px] text-slate-400">تم فحص التطبيقات على جهازك مؤخراً</div>
+                                        <div class="pt-2">
+                                            <span class="inline-block bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-bold px-5 py-1.5 rounded-full">فحص</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        if (step === 4) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col text-right">
+                                    <div class="flex items-center gap-2 pb-3 border-b border-slate-800 text-white text-xs font-extrabold">
+                                        <i class="fa-solid fa-arrow-right text-slate-400"></i>
+                                        <span>إعدادات Play للحماية</span>
+                                    </div>
+
+                                    <div class="mt-4 space-y-3">
+                                        <!-- المفتاح الأول المحدد -->
+                                        <div class="bg-brand-orange/15 border-2 border-brand-orange rounded-2xl p-3 space-y-2">
+                                            <div class="flex items-center justify-between gap-2">
+                                                <div class="text-[11px] font-extrabold text-white leading-snug">
+                                                    فحص التطبيقات باستخدام Play للحماية
+                                                </div>
+                                                <div class="w-10 h-5 bg-blue-500 rounded-full p-0.5 flex items-center justify-end shrink-0 ring-2 ring-brand-orange">
+                                                    <div class="w-4 h-4 bg-white rounded-full shadow"></div>
+                                                </div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <span class="text-[9px] text-slate-300">إيقاف هذا الخيار مؤقتاً</span>
+                                                ${tapBadge}
+                                            </div>
+                                        </div>
+
+                                        <!-- المفتاح الثاني -->
+                                        <div class="bg-slate-800/50 border border-slate-800 rounded-2xl p-3 opacity-60">
+                                            <div class="flex items-center justify-between gap-2">
+                                                <div class="text-[11px] font-bold text-slate-300 leading-snug">
+                                                    تحسين ميزة رصد التطبيقات الضارة
+                                                </div>
+                                                <div class="w-10 h-5 bg-blue-500/70 rounded-full p-0.5 flex items-center justify-end shrink-0">
+                                                    <div class="w-4 h-4 bg-white rounded-full"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        if (step === 5) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col justify-center text-right bg-black/55">
+                                    <div class="bg-[#1e2330] border border-slate-700 rounded-2xl p-4 shadow-2xl space-y-3">
+                                        <div class="text-xs font-extrabold text-white">
+                                            هل تريد إيقاف فحص التطبيقات؟
+                                        </div>
+                                        <p class="text-[10px] text-slate-300 leading-relaxed">
+                                            يمكنك إيقاف Play للحماية مؤقتاً لمدة يوم واحد لتثبيت التطبيق، وسيتم إعادة تفعيله تلقائياً غداً.
+                                        </p>
+                                        <div class="pt-2 flex items-center justify-end gap-2">
+                                            <span class="text-[10px] text-slate-400 font-bold px-2.5 py-1.5">إلغاء</span>
+                                            <div class="relative">
+                                                <span class="inline-block bg-brand-orange text-white text-[10px] font-extrabold px-3 py-1.5 rounded-lg ring-4 ring-brand-orange/30">
+                                                    الإيقاف مؤقتاً
+                                                </span>
+                                                <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 z-20">${tapBadge}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        if (step === 6) {
+                            return `
+                                <div class="p-3.5 flex-1 flex flex-col justify-center text-right bg-black/50">
+                                    <div class="bg-[#1e2330] border border-slate-700 rounded-2xl p-4 shadow-2xl space-y-3.5">
+                                        <div class="flex items-center gap-3">
+                                            <img src="${logo}" alt="خدها زق" class="w-11 h-11 rounded-xl object-cover border border-orange-500/40 bg-[#A93215] shrink-0">
+                                            <div>
+                                                <div class="text-xs font-black text-white">خدها زق</div>
+                                                <div class="text-[10px] text-slate-400 font-mono" dir="ltr">khodhazoq.apk</div>
+                                            </div>
+                                        </div>
+                                        <p class="text-[11px] text-slate-300 font-semibold">
+                                            هل تريد تثبيت هذا التطبيق؟
+                                        </p>
+                                        <div class="pt-1 flex items-center justify-end gap-2">
+                                            <span class="text-[10px] text-slate-400 font-bold px-2.5 py-1.5">إلغاء</span>
+                                            <div class="relative">
+                                                <span class="inline-block bg-emerald-600 text-white text-[11px] font-extrabold px-4 py-1.5 rounded-lg ring-4 ring-brand-orange/50">
+                                                    تثبيت
+                                                </span>
+                                                <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 z-20">${tapBadge}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }
+
+                        return `
+                            <div class="p-4 flex-1 flex flex-col items-center justify-center text-center space-y-3.5">
+                                <div class="relative">
+                                    <img src="${logo}" alt="خدها زق" class="w-20 h-20 rounded-2xl object-cover border-2 border-brand-orange shadow-xl bg-[#A93215]">
+                                    <span class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs absolute -bottom-2 -right-2 border-2 border-[#12151c]">
+                                        <i class="fa-solid fa-check"></i>
+                                    </span>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-black text-white">تم تثبيت «خدها زق» بنجاح!</div>
+                                    <p class="text-[10px] text-slate-400 mt-1 leading-relaxed">
+                                        أقرب عجلاتي في إسكندرية دلوقتي في جيبك وقت العطلة.
+                                    </p>
+                                </div>
+                                <span class="w-full bg-brand-orange text-white text-xs font-extrabold py-2.5 rounded-xl shadow-lg">
+                                    فتح التطبيق 🚲
+                                </span>
+                                <span class="text-[9px] text-emerald-400 font-bold">
+                                    ✓ تقدر ترجّع Play للحماية تاني دلوقتي لو حابب
+                                </span>
+                            </div>
+                        `;
+                    }
+
+                    function renderGuideUI() {
+                        const listEl = document.getElementById('guide-steps-list');
+                        const counterEl = document.getElementById('guide-step-counter');
+                        const screenEl = document.getElementById('guide-phone-screen');
+                        const prevBtn = document.getElementById('guide-prev-btn');
+                        const nextBtn = document.getElementById('guide-next-btn');
+
+                        if (!listEl || !screenEl) return;
+
+                        counterEl.textContent = `الخطوة ${currentGuideStep} من ${GUIDE_STEPS.length}`;
+                        screenEl.innerHTML = renderPhoneScreen(currentGuideStep);
+
+                        prevBtn.disabled = currentGuideStep === 1;
+                        nextBtn.disabled = currentGuideStep === GUIDE_STEPS.length;
+
+                        listEl.innerHTML = GUIDE_STEPS.map(s => {
+                            const active = s.num === currentGuideStep;
+                            return `
+                                <button type="button" onclick="selectGuideStep(${s.num})"
+                                    class="w-full text-right rounded-2xl p-3.5 sm:p-4 border transition-all flex items-center gap-3.5 ${
+                                        active
+                                            ? 'bg-gradient-to-l from-brand-orange/20 to-slate-900 border-brand-orange shadow-lg shadow-orange-950/30'
+                                            : 'bg-slate-900/80 hover:bg-slate-800/80 border-slate-800 hover:border-slate-700'
+                                    }">
+                                    <span class="w-8 h-8 rounded-xl font-black text-xs flex items-center justify-center shrink-0 transition-colors ${
+                                        active
+                                            ? 'bg-brand-orange text-white shadow-md'
+                                            : 'bg-slate-800 text-slate-400 border border-slate-700'
+                                    }">${s.num}</span>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="font-extrabold text-xs sm:text-sm ${active ? 'text-white' : 'text-slate-200'}">
+                                            ${s.title}
+                                        </div>
+                                        <p class="text-[11px] sm:text-xs text-slate-400 mt-0.5 leading-relaxed">
+                                            ${s.desc}
+                                        </p>
+                                    </div>
+                                </button>
+                            `;
+                        }).join('');
+                    }
+
+                    window.selectGuideStep = function (stepNum) {
+                        currentGuideStep = Math.max(1, Math.min(GUIDE_STEPS.length, stepNum));
+                        renderGuideUI();
+                    };
+
+                    window.changeGuideStep = function (delta) {
+                        window.selectGuideStep(currentGuideStep + delta);
+                    };
+
+                    renderGuideUI();
+                })();
+            </script>
         </section>
 
         <!-- =====================================================================
